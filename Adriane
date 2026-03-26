@@ -1,0 +1,8 @@
++ Java 
++
++ public class helloword {
++ public static vida main(string[] args) {
++ system.out println ("Olá,Mundo ! Meu nome é Adriane e este é o primeiro programa no Github.");
++ system.out println ("Turma: 2°2");
++ }
++ }
